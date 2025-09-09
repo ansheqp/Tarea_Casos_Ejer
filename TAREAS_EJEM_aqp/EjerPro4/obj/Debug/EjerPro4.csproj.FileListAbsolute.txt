@@ -1,0 +1,7 @@
+C:\Users\anggi\OneDrive\Escritorio\prueba\Ing_Anshe\Casos Propuestos_AQP\EjerPro4\bin\Debug\EjerPro4.exe.config
+C:\Users\anggi\OneDrive\Escritorio\prueba\Ing_Anshe\Casos Propuestos_AQP\EjerPro4\bin\Debug\EjerPro4.exe
+C:\Users\anggi\OneDrive\Escritorio\prueba\Ing_Anshe\Casos Propuestos_AQP\EjerPro4\bin\Debug\EjerPro4.pdb
+C:\Users\anggi\OneDrive\Escritorio\prueba\Ing_Anshe\Casos Propuestos_AQP\EjerPro4\obj\Debug\EjerPro4.csproj.AssemblyReference.cache
+C:\Users\anggi\OneDrive\Escritorio\prueba\Ing_Anshe\Casos Propuestos_AQP\EjerPro4\obj\Debug\EjerPro4.csproj.CoreCompileInputs.cache
+C:\Users\anggi\OneDrive\Escritorio\prueba\Ing_Anshe\Casos Propuestos_AQP\EjerPro4\obj\Debug\EjerPro4.exe
+C:\Users\anggi\OneDrive\Escritorio\prueba\Ing_Anshe\Casos Propuestos_AQP\EjerPro4\obj\Debug\EjerPro4.pdb

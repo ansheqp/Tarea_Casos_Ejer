@@ -1,0 +1,7 @@
+C:\Users\anggi\OneDrive\Escritorio\AnsheVisualStudio\Ing_Anshe\Ejer Prop_AQP\EjerPro1\bin\Debug\EjerPro1.exe.config
+C:\Users\anggi\OneDrive\Escritorio\AnsheVisualStudio\Ing_Anshe\Ejer Prop_AQP\EjerPro1\bin\Debug\EjerPro1.exe
+C:\Users\anggi\OneDrive\Escritorio\AnsheVisualStudio\Ing_Anshe\Ejer Prop_AQP\EjerPro1\bin\Debug\EjerPro1.pdb
+C:\Users\anggi\OneDrive\Escritorio\AnsheVisualStudio\Ing_Anshe\Ejer Prop_AQP\EjerPro1\obj\Debug\EjerPro1.csproj.AssemblyReference.cache
+C:\Users\anggi\OneDrive\Escritorio\AnsheVisualStudio\Ing_Anshe\Ejer Prop_AQP\EjerPro1\obj\Debug\EjerPro1.csproj.CoreCompileInputs.cache
+C:\Users\anggi\OneDrive\Escritorio\AnsheVisualStudio\Ing_Anshe\Ejer Prop_AQP\EjerPro1\obj\Debug\EjerPro1.exe
+C:\Users\anggi\OneDrive\Escritorio\AnsheVisualStudio\Ing_Anshe\Ejer Prop_AQP\EjerPro1\obj\Debug\EjerPro1.pdb

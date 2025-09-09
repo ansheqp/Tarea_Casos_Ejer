@@ -1,0 +1,256 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9F920E44-2642-49A3-9582-DC330350CA69}|CasoPro07\\CasoPro07.pyproj|C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\CasoPro07\\CasoPro07.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{9F920E44-2642-49A3-9582-DC330350CA69}|CasoPro07\\CasoPro07.pyproj|solutionrelative:CasoPro07\\CasoPro07.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E72B6E1-13C6-488D-9466-C9A48954EDCF}|CasoPro06\\CasoPro06.pyproj|C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\CasoPro06\\CasoPro06.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{8E72B6E1-13C6-488D-9466-C9A48954EDCF}|CasoPro06\\CasoPro06.pyproj|solutionrelative:CasoPro06\\CasoPro06.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E89FEFD2-C08F-4FB5-8D16-0AD41DA58CC3}|CasoPro05\\CasoPro05.pyproj|C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\CasoPro05\\CasoPro05.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E89FEFD2-C08F-4FB5-8D16-0AD41DA58CC3}|CasoPro05\\CasoPro05.pyproj|solutionrelative:CasoPro05\\CasoPro05.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBD88DEC-5199-43B3-892C-9A409F6A82A9}|CasoPro04\\CasoPro04.pyproj|C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\CasoPro04\\CasoPro04.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{BBD88DEC-5199-43B3-892C-9A409F6A82A9}|CasoPro04\\CasoPro04.pyproj|solutionrelative:CasoPro04\\CasoPro04.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4897DF60-97BF-49E6-BC85-699CCA567412}|CasoPro03\\CasoPro03.pyproj|C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\CasoPro03\\CasoPro03.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{4897DF60-97BF-49E6-BC85-699CCA567412}|CasoPro03\\CasoPro03.pyproj|solutionrelative:CasoPro03\\CasoPro03.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B508D97-719F-4863-8685-94464C9DDEC2}|CasoPro02\\CasoPro02.pyproj|C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\CasoPro02\\CasoPro02.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{9B508D97-719F-4863-8685-94464C9DDEC2}|CasoPro02\\CasoPro02.pyproj|solutionrelative:CasoPro02\\CasoPro02.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27A6C842-AFAF-46E5-9114-73BBC9F57596}|CasoPro1\\CasoPro1.csproj|C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\casopro1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27A6C842-AFAF-46E5-9114-73BBC9F57596}|CasoPro1\\CasoPro1.csproj|solutionrelative:casopro1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87BEFABE-AB14-4E85-A791-CCE8412D6853}|CasoPro7\\CasoPro7.csproj|c:\\users\\anggi\\onedrive\\escritorio\\prueba\\ing_anshe\\tarea_casos_aqp\\casopro7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87BEFABE-AB14-4E85-A791-CCE8412D6853}|CasoPro7\\CasoPro7.csproj|solutionrelative:casopro7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{214085B6-106D-4263-9501-BC45DE6CA659}|CasoPro6\\CasoPro6.csproj|C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\casopro6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{214085B6-106D-4263-9501-BC45DE6CA659}|CasoPro6\\CasoPro6.csproj|solutionrelative:casopro6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5422668E-BED7-4406-BD1C-8CD94F4F5A56}|CasoPro5\\CasoPro5.csproj|C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\casopro5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5422668E-BED7-4406-BD1C-8CD94F4F5A56}|CasoPro5\\CasoPro5.csproj|solutionrelative:casopro5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8444E235-520D-487E-AA4E-F8CDA0A077FB}|CasoPro4\\CasoPro4.csproj|C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\casopro4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8444E235-520D-487E-AA4E-F8CDA0A077FB}|CasoPro4\\CasoPro4.csproj|solutionrelative:casopro4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31309262-0D7B-4071-8347-6BFD2529D253}|CasoPro3\\CasoPro3.csproj|C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\casopro3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31309262-0D7B-4071-8347-6BFD2529D253}|CasoPro3\\CasoPro3.csproj|solutionrelative:casopro3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C723F3-F26D-47B5-AAA8-0A879240C38E}|CasoPro2\\CasoPro2.csproj|C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\casopro2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2C723F3-F26D-47B5-AAA8-0A879240C38E}|CasoPro2\\CasoPro2.csproj|solutionrelative:casopro2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E35538B-AA29-4C9D-9B99-C9D39EEE115B}|CasoPro01\\CasoPro01.pyproj|C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\CasoPro01\\CasoPro01.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{2E35538B-AA29-4C9D-9B99-C9D39EEE115B}|CasoPro01\\CasoPro01.pyproj|solutionrelative:CasoPro01\\CasoPro01.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CasoPro04.py",
+              "DocumentMoniker": "C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\CasoPro04\\CasoPro04.py",
+              "RelativeDocumentMoniker": "CasoPro04\\CasoPro04.py",
+              "ToolTip": "C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\CasoPro04\\CasoPro04.py",
+              "RelativeToolTip": "CasoPro04\\CasoPro04.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAMtSURBVDhPrZS9T1tnFMZ/1/cLGxy7BNuJIeCG2hIiSSWqRmmR8Fh16lhVVVTRIR34Ezo2kSqUqUJeKkHLEqlDWZAyUJZEoUNaoTatXEgsQykGFFyw8de997337RA5MeYqUx/pDOc55zx6znmlF/5PSCmVzjybzX4/NTV1U9f1TvoUKpWKrFard5aXl\u002B/u7e1Vu\u002BtaNzE9PU0ikeimX2J1dVUWi8UvVFWVKysr3xQKhXJn/YwgQKFQ6KZQVZVUKoWu64FsNhtNp9O3LMsKapo2u7Gxcdju8xVMJpPdFIry6jqGYeiTk5MDuq5/IqW0hBBfFwqFOkCgc6gNwzDORPuuqqqytLTE3Nycura2diEUCk2Yphlvz/o63Nzc7KbQNI10Os27N95n4vp7aAGFZv3Emp\u002Bf//tUX2fSxtjYWDdFzRL8lD9kv9qk2bTRA3AxrGoXh4b7A4FXi/oK\u002Bjm0\u002BpI8269xUKnz\u002BOk\u002BwrGJ9Rn6R\u002BNDI/F4vK/d53vDVCp1JioNwaONPfI7ZTzh4AmXaq2hNEQgGA6HQ\u002B1ZX0EA13VxUfjrucO9xwf8tl3m2qUoE6l\u002BzvfqCOEghCAWrV9d\u002Bu7mz17zjyee5w37rry1tQXAbkvnxycn7JZPEMLGdRyE4\u002BA6Np7r4CkKhvIcmuvQWh8n9uWsr8NMJkMmk6Ehezg4riGEg\u002BcINDwiQY1ISCca0nk7FeJasgpuE6x/wN75wNdhPp8HYGe3iWXZeEIw3K8xk20SVI\u002BR0gPpETWOGAwegGi8EHWPI691ODKYwAiAEA63sgbvXPiV8dgzrsQLXBnIM9RbRBH/gqiBWwc9eeQraNs2tm0z8obJ5YEgYVMlds5DkS54NggLPA9cQAZA6tBz1cUY/NZ35VKpBIAJfJ69TMWCRGQLWja4LVAioARBV8DMHGG\u002B\u002BSc9bz1dXFyc9RUcHR09lSuKgumVJLW6gtsC9xB6b4BUQD2/88P93a8ePLj3KJfLNc4ILiwsvPwIOvHZpx9uXzIHU9i/v3iAk1\u002BQfdelG5woP3x4u5jL5RrdM6\u002BFlPKc9Jy7srW9J2vrnrRK21LK\u002B1LKj2dmZlLtvv8AoKdgTW7XN1wAAAAASUVORK5CYII=",
+              "WhenOpened": "2025-09-09T01:41:58.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\CasoPro1\\Program.cs",
+              "RelativeDocumentMoniker": "CasoPro1\\Program.cs",
+              "ToolTip": "C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\CasoPro1\\Program.cs",
+              "RelativeToolTip": "CasoPro1\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T00:44:17.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\CasoPro2\\Program.cs",
+              "RelativeDocumentMoniker": "CasoPro2\\Program.cs",
+              "ToolTip": "C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\CasoPro2\\Program.cs",
+              "RelativeToolTip": "CasoPro2\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABIAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T01:13:32.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CasoPro07.py",
+              "DocumentMoniker": "C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\CasoPro07\\CasoPro07.py",
+              "RelativeDocumentMoniker": "CasoPro07\\CasoPro07.py",
+              "ToolTip": "C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\CasoPro07\\CasoPro07.py",
+              "RelativeToolTip": "CasoPro07\\CasoPro07.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAWAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAMtSURBVDhPrZS9T1tnFMZ/1/cLGxy7BNuJIeCG2hIiSSWqRmmR8Fh16lhVVVTRIR34Ezo2kSqUqUJeKkHLEqlDWZAyUJZEoUNaoTatXEgsQykGFFyw8de997337RA5MeYqUx/pDOc55zx6znmlF/5PSCmVzjybzX4/NTV1U9f1TvoUKpWKrFard5aXl\u002B/u7e1Vu\u002BtaNzE9PU0ikeimX2J1dVUWi8UvVFWVKysr3xQKhXJn/YwgQKFQ6KZQVZVUKoWu64FsNhtNp9O3LMsKapo2u7Gxcdju8xVMJpPdFIry6jqGYeiTk5MDuq5/IqW0hBBfFwqFOkCgc6gNwzDORPuuqqqytLTE3Nycura2diEUCk2Yphlvz/o63Nzc7KbQNI10Os27N95n4vp7aAGFZv3Emp\u002Bf//tUX2fSxtjYWDdFzRL8lD9kv9qk2bTRA3AxrGoXh4b7A4FXi/oK\u002Bjm0\u002BpI8269xUKnz\u002BOk\u002BwrGJ9Rn6R\u002BNDI/F4vK/d53vDVCp1JioNwaONPfI7ZTzh4AmXaq2hNEQgGA6HQ\u002B1ZX0EA13VxUfjrucO9xwf8tl3m2qUoE6l\u002BzvfqCOEghCAWrV9d\u002Bu7mz17zjyee5w37rry1tQXAbkvnxycn7JZPEMLGdRyE4\u002BA6Np7r4CkKhvIcmuvQWh8n9uWsr8NMJkMmk6Ehezg4riGEg\u002BcINDwiQY1ISCca0nk7FeJasgpuE6x/wN75wNdhPp8HYGe3iWXZeEIw3K8xk20SVI\u002BR0gPpETWOGAwegGi8EHWPI691ODKYwAiAEA63sgbvXPiV8dgzrsQLXBnIM9RbRBH/gqiBWwc9eeQraNs2tm0z8obJ5YEgYVMlds5DkS54NggLPA9cQAZA6tBz1cUY/NZ35VKpBIAJfJ69TMWCRGQLWja4LVAioARBV8DMHGG\u002B\u002BSc9bz1dXFyc9RUcHR09lSuKgumVJLW6gtsC9xB6b4BUQD2/88P93a8ePLj3KJfLNc4ILiwsvPwIOvHZpx9uXzIHU9i/v3iAk1\u002BQfdelG5woP3x4u5jL5RrdM6\u002BFlPKc9Jy7srW9J2vrnrRK21LK\u002B1LKj2dmZlLtvv8AoKdgTW7XN1wAAAAASUVORK5CYII=",
+              "WhenOpened": "2025-09-09T01:43:29.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\CasoPro5\\Program.cs",
+              "RelativeDocumentMoniker": "CasoPro5\\Program.cs",
+              "ToolTip": "C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\CasoPro5\\Program.cs",
+              "RelativeToolTip": "CasoPro5\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T03:09:40.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\CasoPro6\\Program.cs",
+              "RelativeDocumentMoniker": "CasoPro6\\Program.cs",
+              "ToolTip": "C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\CasoPro6\\Program.cs",
+              "RelativeToolTip": "CasoPro6\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T03:16:15.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\CasoPro7\\Program.cs",
+              "RelativeDocumentMoniker": "CasoPro7\\Program.cs",
+              "ToolTip": "C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\CasoPro7\\Program.cs",
+              "RelativeToolTip": "CasoPro7\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T03:18:52.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CasoPro02.py",
+              "DocumentMoniker": "C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\CasoPro02\\CasoPro02.py",
+              "RelativeDocumentMoniker": "CasoPro02\\CasoPro02.py",
+              "ToolTip": "C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\CasoPro02\\CasoPro02.py",
+              "RelativeToolTip": "CasoPro02\\CasoPro02.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAANAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAMtSURBVDhPrZS9T1tnFMZ/1/cLGxy7BNuJIeCG2hIiSSWqRmmR8Fh16lhVVVTRIR34Ezo2kSqUqUJeKkHLEqlDWZAyUJZEoUNaoTatXEgsQykGFFyw8de997337RA5MeYqUx/pDOc55zx6znmlF/5PSCmVzjybzX4/NTV1U9f1TvoUKpWKrFard5aXl\u002B/u7e1Vu\u002BtaNzE9PU0ikeimX2J1dVUWi8UvVFWVKysr3xQKhXJn/YwgQKFQ6KZQVZVUKoWu64FsNhtNp9O3LMsKapo2u7Gxcdju8xVMJpPdFIry6jqGYeiTk5MDuq5/IqW0hBBfFwqFOkCgc6gNwzDORPuuqqqytLTE3Nycura2diEUCk2Yphlvz/o63Nzc7KbQNI10Os27N95n4vp7aAGFZv3Emp\u002Bf//tUX2fSxtjYWDdFzRL8lD9kv9qk2bTRA3AxrGoXh4b7A4FXi/oK\u002Bjm0\u002BpI8269xUKnz\u002BOk\u002BwrGJ9Rn6R\u002BNDI/F4vK/d53vDVCp1JioNwaONPfI7ZTzh4AmXaq2hNEQgGA6HQ\u002B1ZX0EA13VxUfjrucO9xwf8tl3m2qUoE6l\u002BzvfqCOEghCAWrV9d\u002Bu7mz17zjyee5w37rry1tQXAbkvnxycn7JZPEMLGdRyE4\u002BA6Np7r4CkKhvIcmuvQWh8n9uWsr8NMJkMmk6Ehezg4riGEg\u002BcINDwiQY1ISCca0nk7FeJasgpuE6x/wN75wNdhPp8HYGe3iWXZeEIw3K8xk20SVI\u002BR0gPpETWOGAwegGi8EHWPI691ODKYwAiAEA63sgbvXPiV8dgzrsQLXBnIM9RbRBH/gqiBWwc9eeQraNs2tm0z8obJ5YEgYVMlds5DkS54NggLPA9cQAZA6tBz1cUY/NZ35VKpBIAJfJ69TMWCRGQLWja4LVAioARBV8DMHGG\u002B\u002BSc9bz1dXFyc9RUcHR09lSuKgumVJLW6gtsC9xB6b4BUQD2/88P93a8ePLj3KJfLNc4ILiwsvPwIOvHZpx9uXzIHU9i/v3iAk1\u002BQfdelG5woP3x4u5jL5RrdM6\u002BFlPKc9Jy7srW9J2vrnrRK21LK\u002B1LKj2dmZlLtvv8AoKdgTW7XN1wAAAAASUVORK5CYII=",
+              "WhenOpened": "2025-09-09T01:29:30.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CasoPro05.py",
+              "DocumentMoniker": "C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\CasoPro05\\CasoPro05.py",
+              "RelativeDocumentMoniker": "CasoPro05\\CasoPro05.py",
+              "ToolTip": "C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\CasoPro05\\CasoPro05.py",
+              "RelativeToolTip": "CasoPro05\\CasoPro05.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAMtSURBVDhPrZS9T1tnFMZ/1/cLGxy7BNuJIeCG2hIiSSWqRmmR8Fh16lhVVVTRIR34Ezo2kSqUqUJeKkHLEqlDWZAyUJZEoUNaoTatXEgsQykGFFyw8de997337RA5MeYqUx/pDOc55zx6znmlF/5PSCmVzjybzX4/NTV1U9f1TvoUKpWKrFard5aXl\u002B/u7e1Vu\u002BtaNzE9PU0ikeimX2J1dVUWi8UvVFWVKysr3xQKhXJn/YwgQKFQ6KZQVZVUKoWu64FsNhtNp9O3LMsKapo2u7Gxcdju8xVMJpPdFIry6jqGYeiTk5MDuq5/IqW0hBBfFwqFOkCgc6gNwzDORPuuqqqytLTE3Nycura2diEUCk2Yphlvz/o63Nzc7KbQNI10Os27N95n4vp7aAGFZv3Emp\u002Bf//tUX2fSxtjYWDdFzRL8lD9kv9qk2bTRA3AxrGoXh4b7A4FXi/oK\u002Bjm0\u002BpI8269xUKnz\u002BOk\u002BwrGJ9Rn6R\u002BNDI/F4vK/d53vDVCp1JioNwaONPfI7ZTzh4AmXaq2hNEQgGA6HQ\u002B1ZX0EA13VxUfjrucO9xwf8tl3m2qUoE6l\u002BzvfqCOEghCAWrV9d\u002Bu7mz17zjyee5w37rry1tQXAbkvnxycn7JZPEMLGdRyE4\u002BA6Np7r4CkKhvIcmuvQWh8n9uWsr8NMJkMmk6Ehezg4riGEg\u002BcINDwiQY1ISCca0nk7FeJasgpuE6x/wN75wNdhPp8HYGe3iWXZeEIw3K8xk20SVI\u002BR0gPpETWOGAwegGi8EHWPI691ODKYwAiAEA63sgbvXPiV8dgzrsQLXBnIM9RbRBH/gqiBWwc9eeQraNs2tm0z8obJ5YEgYVMlds5DkS54NggLPA9cQAZA6tBz1cUY/NZ35VKpBIAJfJ69TMWCRGQLWja4LVAioARBV8DMHGG\u002B\u002BSc9bz1dXFyc9RUcHR09lSuKgumVJLW6gtsC9xB6b4BUQD2/88P93a8ePLj3KJfLNc4ILiwsvPwIOvHZpx9uXzIHU9i/v3iAk1\u002BQfdelG5woP3x4u5jL5RrdM6\u002BFlPKc9Jy7srW9J2vrnrRK21LK\u002B1LKj2dmZlLtvv8AoKdgTW7XN1wAAAAASUVORK5CYII=",
+              "WhenOpened": "2025-09-09T01:42:31.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CasoPro06.py",
+              "DocumentMoniker": "C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\CasoPro06\\CasoPro06.py",
+              "RelativeDocumentMoniker": "CasoPro06\\CasoPro06.py",
+              "ToolTip": "C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\CasoPro06\\CasoPro06.py",
+              "RelativeToolTip": "CasoPro06\\CasoPro06.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAMtSURBVDhPrZS9T1tnFMZ/1/cLGxy7BNuJIeCG2hIiSSWqRmmR8Fh16lhVVVTRIR34Ezo2kSqUqUJeKkHLEqlDWZAyUJZEoUNaoTatXEgsQykGFFyw8de997337RA5MeYqUx/pDOc55zx6znmlF/5PSCmVzjybzX4/NTV1U9f1TvoUKpWKrFard5aXl\u002B/u7e1Vu\u002BtaNzE9PU0ikeimX2J1dVUWi8UvVFWVKysr3xQKhXJn/YwgQKFQ6KZQVZVUKoWu64FsNhtNp9O3LMsKapo2u7Gxcdju8xVMJpPdFIry6jqGYeiTk5MDuq5/IqW0hBBfFwqFOkCgc6gNwzDORPuuqqqytLTE3Nycura2diEUCk2Yphlvz/o63Nzc7KbQNI10Os27N95n4vp7aAGFZv3Emp\u002Bf//tUX2fSxtjYWDdFzRL8lD9kv9qk2bTRA3AxrGoXh4b7A4FXi/oK\u002Bjm0\u002BpI8269xUKnz\u002BOk\u002BwrGJ9Rn6R\u002BNDI/F4vK/d53vDVCp1JioNwaONPfI7ZTzh4AmXaq2hNEQgGA6HQ\u002B1ZX0EA13VxUfjrucO9xwf8tl3m2qUoE6l\u002BzvfqCOEghCAWrV9d\u002Bu7mz17zjyee5w37rry1tQXAbkvnxycn7JZPEMLGdRyE4\u002BA6Np7r4CkKhvIcmuvQWh8n9uWsr8NMJkMmk6Ehezg4riGEg\u002BcINDwiQY1ISCca0nk7FeJasgpuE6x/wN75wNdhPp8HYGe3iWXZeEIw3K8xk20SVI\u002BR0gPpETWOGAwegGi8EHWPI691ODKYwAiAEA63sgbvXPiV8dgzrsQLXBnIM9RbRBH/gqiBWwc9eeQraNs2tm0z8obJ5YEgYVMlds5DkS54NggLPA9cQAZA6tBz1cUY/NZ35VKpBIAJfJ69TMWCRGQLWja4LVAioARBV8DMHGG\u002B\u002BSc9bz1dXFyc9RUcHR09lSuKgumVJLW6gtsC9xB6b4BUQD2/88P93a8ePLj3KJfLNc4ILiwsvPwIOvHZpx9uXzIHU9i/v3iAk1\u002BQfdelG5woP3x4u5jL5RrdM6\u002BFlPKc9Jy7srW9J2vrnrRK21LK\u002B1LKj2dmZlLtvv8AoKdgTW7XN1wAAAAASUVORK5CYII=",
+              "WhenOpened": "2025-09-09T01:43:05.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CasoPro03.py",
+              "DocumentMoniker": "C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\CasoPro03\\CasoPro03.py",
+              "RelativeDocumentMoniker": "CasoPro03\\CasoPro03.py",
+              "ToolTip": "C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\CasoPro03\\CasoPro03.py",
+              "RelativeToolTip": "CasoPro03\\CasoPro03.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAUAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAMtSURBVDhPrZS9T1tnFMZ/1/cLGxy7BNuJIeCG2hIiSSWqRmmR8Fh16lhVVVTRIR34Ezo2kSqUqUJeKkHLEqlDWZAyUJZEoUNaoTatXEgsQykGFFyw8de997337RA5MeYqUx/pDOc55zx6znmlF/5PSCmVzjybzX4/NTV1U9f1TvoUKpWKrFard5aXl\u002B/u7e1Vu\u002BtaNzE9PU0ikeimX2J1dVUWi8UvVFWVKysr3xQKhXJn/YwgQKFQ6KZQVZVUKoWu64FsNhtNp9O3LMsKapo2u7Gxcdju8xVMJpPdFIry6jqGYeiTk5MDuq5/IqW0hBBfFwqFOkCgc6gNwzDORPuuqqqytLTE3Nycura2diEUCk2Yphlvz/o63Nzc7KbQNI10Os27N95n4vp7aAGFZv3Emp\u002Bf//tUX2fSxtjYWDdFzRL8lD9kv9qk2bTRA3AxrGoXh4b7A4FXi/oK\u002Bjm0\u002BpI8269xUKnz\u002BOk\u002BwrGJ9Rn6R\u002BNDI/F4vK/d53vDVCp1JioNwaONPfI7ZTzh4AmXaq2hNEQgGA6HQ\u002B1ZX0EA13VxUfjrucO9xwf8tl3m2qUoE6l\u002BzvfqCOEghCAWrV9d\u002Bu7mz17zjyee5w37rry1tQXAbkvnxycn7JZPEMLGdRyE4\u002BA6Np7r4CkKhvIcmuvQWh8n9uWsr8NMJkMmk6Ehezg4riGEg\u002BcINDwiQY1ISCca0nk7FeJasgpuE6x/wN75wNdhPp8HYGe3iWXZeEIw3K8xk20SVI\u002BR0gPpETWOGAwegGi8EHWPI691ODKYwAiAEA63sgbvXPiV8dgzrsQLXBnIM9RbRBH/gqiBWwc9eeQraNs2tm0z8obJ5YEgYVMlds5DkS54NggLPA9cQAZA6tBz1cUY/NZ35VKpBIAJfJ69TMWCRGQLWja4LVAioARBV8DMHGG\u002B\u002BSc9bz1dXFyc9RUcHR09lSuKgumVJLW6gtsC9xB6b4BUQD2/88P93a8ePLj3KJfLNc4ILiwsvPwIOvHZpx9uXzIHU9i/v3iAk1\u002BQfdelG5woP3x4u5jL5RrdM6\u002BFlPKc9Jy7srW9J2vrnrRK21LK\u002B1LKj2dmZlLtvv8AoKdgTW7XN1wAAAAASUVORK5CYII=",
+              "WhenOpened": "2025-09-09T01:33:21.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\CasoPro3\\Program.cs",
+              "RelativeDocumentMoniker": "CasoPro3\\Program.cs",
+              "ToolTip": "C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\CasoPro3\\Program.cs",
+              "RelativeToolTip": "CasoPro3\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T02:28:56.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\CasoPro4\\Program.cs",
+              "RelativeDocumentMoniker": "CasoPro4\\Program.cs",
+              "ToolTip": "C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\CasoPro4\\Program.cs",
+              "RelativeToolTip": "CasoPro4\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T02:39:19.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CasoPro01.py",
+              "DocumentMoniker": "C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\CasoPro01\\CasoPro01.py",
+              "RelativeDocumentMoniker": "CasoPro01\\CasoPro01.py",
+              "ToolTip": "C:\\Users\\anggi\\OneDrive\\Escritorio\\prueba\\Ing_Anshe\\TAREA_CASOS_aqp\\CasoPro01\\CasoPro01.py",
+              "RelativeToolTip": "CasoPro01\\CasoPro01.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAMtSURBVDhPrZS9T1tnFMZ/1/cLGxy7BNuJIeCG2hIiSSWqRmmR8Fh16lhVVVTRIR34Ezo2kSqUqUJeKkHLEqlDWZAyUJZEoUNaoTatXEgsQykGFFyw8de997337RA5MeYqUx/pDOc55zx6znmlF/5PSCmVzjybzX4/NTV1U9f1TvoUKpWKrFard5aXl\u002B/u7e1Vu\u002BtaNzE9PU0ikeimX2J1dVUWi8UvVFWVKysr3xQKhXJn/YwgQKFQ6KZQVZVUKoWu64FsNhtNp9O3LMsKapo2u7Gxcdju8xVMJpPdFIry6jqGYeiTk5MDuq5/IqW0hBBfFwqFOkCgc6gNwzDORPuuqqqytLTE3Nycura2diEUCk2Yphlvz/o63Nzc7KbQNI10Os27N95n4vp7aAGFZv3Emp\u002Bf//tUX2fSxtjYWDdFzRL8lD9kv9qk2bTRA3AxrGoXh4b7A4FXi/oK\u002Bjm0\u002BpI8269xUKnz\u002BOk\u002BwrGJ9Rn6R\u002BNDI/F4vK/d53vDVCp1JioNwaONPfI7ZTzh4AmXaq2hNEQgGA6HQ\u002B1ZX0EA13VxUfjrucO9xwf8tl3m2qUoE6l\u002BzvfqCOEghCAWrV9d\u002Bu7mz17zjyee5w37rry1tQXAbkvnxycn7JZPEMLGdRyE4\u002BA6Np7r4CkKhvIcmuvQWh8n9uWsr8NMJkMmk6Ehezg4riGEg\u002BcINDwiQY1ISCca0nk7FeJasgpuE6x/wN75wNdhPp8HYGe3iWXZeEIw3K8xk20SVI\u002BR0gPpETWOGAwegGi8EHWPI691ODKYwAiAEA63sgbvXPiV8dgzrsQLXBnIM9RbRBH/gqiBWwc9eeQraNs2tm0z8obJ5YEgYVMlds5DkS54NggLPA9cQAZA6tBz1cUY/NZ35VKpBIAJfJ69TMWCRGQLWja4LVAioARBV8DMHGG\u002B\u002BSc9bz1dXFyc9RUcHR09lSuKgumVJLW6gtsC9xB6b4BUQD2/88P93a8ePLj3KJfLNc4ILiwsvPwIOvHZpx9uXzIHU9i/v3iAk1\u002BQfdelG5woP3x4u5jL5RrdM6\u002BFlPKc9Jy7srW9J2vrnrRK21LK\u002B1LKj2dmZlLtvv8AoKdgTW7XN1wAAAAASUVORK5CYII=",
+              "WhenOpened": "2025-09-09T01:15:07.91Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

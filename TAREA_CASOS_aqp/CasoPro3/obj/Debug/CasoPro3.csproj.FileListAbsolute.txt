@@ -1,0 +1,7 @@
+C:\Users\anggi\OneDrive\Escritorio\prueba\Ing_Anshe\TAREA_CASOS_aqp\CasoPro3\bin\Debug\CasoPro3.exe.config
+C:\Users\anggi\OneDrive\Escritorio\prueba\Ing_Anshe\TAREA_CASOS_aqp\CasoPro3\bin\Debug\CasoPro3.exe
+C:\Users\anggi\OneDrive\Escritorio\prueba\Ing_Anshe\TAREA_CASOS_aqp\CasoPro3\bin\Debug\CasoPro3.pdb
+C:\Users\anggi\OneDrive\Escritorio\prueba\Ing_Anshe\TAREA_CASOS_aqp\CasoPro3\obj\Debug\CasoPro3.csproj.AssemblyReference.cache
+C:\Users\anggi\OneDrive\Escritorio\prueba\Ing_Anshe\TAREA_CASOS_aqp\CasoPro3\obj\Debug\CasoPro3.csproj.CoreCompileInputs.cache
+C:\Users\anggi\OneDrive\Escritorio\prueba\Ing_Anshe\TAREA_CASOS_aqp\CasoPro3\obj\Debug\CasoPro3.exe
+C:\Users\anggi\OneDrive\Escritorio\prueba\Ing_Anshe\TAREA_CASOS_aqp\CasoPro3\obj\Debug\CasoPro3.pdb
